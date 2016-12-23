@@ -6,6 +6,8 @@ we managed to hook up the openlog module (the module that will record the data) 
 
 We found an old mobile phone at home which had an old 8GB SD Card in it- perfect for our needs. We extracted the SD Card from the phone and hooked it up to the OpenLog module. We had hard times booting up the module. After a while - we noticed a "Card Error" message in the Serial Terminal (btw we use CoolTerm). We managed to format the card, and everything works!. We can list files, read file content, review remaining space on the card etc. We are still not able to download the files easily to the laptop without removing the SD Card. I hope we can find a way to do that later. It is very cumbersome otherwise.
 
+![basic wiring of OpenLog](https://github.com/chenbekor/rattling-sensor/blob/d3bbf34cebad730c4923209155c8ffb7f26242e2/docs/WhatsApp%20Image%202016-12-24%20at%2000.31.54.jpeghttps://github.com/chenbekor/rattling-sensor/blob/d3bbf34cebad730c4923209155c8ffb7f26242e2/docs/WhatsApp%20Image%202016-12-24%20at%2000.31.54.jpeg)
+
 So - we are very happy with the first day. We got the basic OpenLog up and running.
 
 Next, we will try to hook up the Arduino, record some data and load this data to the PC.
